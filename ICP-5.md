@@ -34,6 +34,16 @@ Step-4** Then, we pass the query i.e restaurant and place using recipe and place
 
 ## **Output:**
 
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/icp-5/Doc/output-1.png)
+
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/icp-5/Doc/output-2.png)
+
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/icp-5/Doc/output-3.png)
+
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/icp-5/Doc/output-4.png)
+
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/icp-5/Doc/output-5.png)
+
 
 
 
