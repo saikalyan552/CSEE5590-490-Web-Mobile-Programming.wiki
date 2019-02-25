@@ -5,6 +5,9 @@ name: Vytla Sai Kalyan
 Student No: 31
 
 ## **YouTube link**
+ https://youtu.be/XD5N_eDiCr0
+
+
 
 **Step-1**:
 I create an angular project using the terminal and opened in the webstorm, in the src:app: header we write the HTML code in the component.html and typescript code in component.ts.
