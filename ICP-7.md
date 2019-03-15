@@ -4,6 +4,10 @@
 
 **ID:** 31.
 
+## **YOUTUBE VIDEO**
+
+https://www.youtube.com/watch?v=PokqPLLc2qQ
+
 **Step-1:** Downloaded source code from link provided and in the source code everything is given but we need to just add update and delete functionality for CustomersManagementSystem.So first took an overlook of code and then updated the customer.js in the routes to provide the navigation between the pages.
 
 ![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/icp-7/doc/img-1.png)
