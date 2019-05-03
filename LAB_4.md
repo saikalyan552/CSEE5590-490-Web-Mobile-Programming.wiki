@@ -65,8 +65,33 @@ In-camera activity, we add API-key for visual-recognization and classify the ima
 
 ![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/Lab-4/doc/1%20b.png)
 
+
+## **Parameters**
+
+a. Login
+
+b. Register
+
+c.Camera
+
+d. Map
+
+
 ## **OUTPUT**
 
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/Lab-4/doc/WhatsApp%20Image%202019-05-03%20at%209.53.49%20AM.jpeg)
+
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/Lab-4/doc/WhatsApp%20Image%202019-05-03%20at%209.53.49%20AM%20(1).jpeg)
+
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/Lab-4/doc/WhatsApp%20Image%202019-05-03%20at%209.53.49%20AM%20(2).jpeg)
+
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/Lab-4/doc/WhatsApp%20Image%202019-05-03%20at%209.53.49%20AM%20(3).jpeg)
+
+![](https://github.com/saikalyan552/CSEE5590-490-Web-Mobile-Programming/blob/master/Lab-4/doc/WhatsApp%20Image%202019-05-03%20at%209.53.49%20AM%20(4).jpeg)
+
+### **Conclusion**
+
+Here we design a simple android application that can have features like Location search and image recognization using API keys. 
 
 
 
