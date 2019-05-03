@@ -1,3 +1,17 @@
+**Name:** Vytla Sai Kalyan
+**Class ID:** 31
+
+**Name:** Bala Vignan Reddy
+**Class ID:** 9
+
+**Name:** Ugandhar Reddy
+**Class ID:** 24
+
+## ## Youtube Link
+1. Code:
+2. Demo:
+
+
 ## **Introduction**
 
 In this lab, we add two hardware features like location and Camera. For the location, we use Google-Maps service in Google Cloud Platform. Then, we used API related to Machine Learning like Image Detection. Here, we used IBM-Watson API and for storage firebase Authentication to validate Sign-in and Sign-up.
